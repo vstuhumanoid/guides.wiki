@@ -1,4 +1,6 @@
 # For developers
+### General
+* [git flow](https://github.com/vstuhumanoid/guides/wiki/git-flow)
 ### ROS Basics
 * [Установка и первоначальная настройка ROS](https://github.com/vstuhumanoid/guides/wiki/Установка-и-первоначальная-настройка-ROS)
 * [Создание пакета ROS](https://github.com/vstuhumanoid/guides/wiki/Создание-пакета-ROS)
